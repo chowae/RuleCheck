@@ -6,7 +6,7 @@
 - 프로젝트 유형: 6번 바이브 AI제거형
 - 개발 언어: Python 3
 - 개발 환경: Kali Linux
-- 참고 오픈소스: Agentic Radar (잠정)
+- 참고 오픈소스: SecLab Taskflow Agent
 
 ## 2. 개발 배경
 
