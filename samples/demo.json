@@ -1,0 +1,15 @@
+[
+    {
+        "name": "정상 환경",
+        "audit_logging": true,
+        "backup_enabled": true
+    },
+    {
+        "name": "보안 개선 필요 환경",
+        "audit_logging": false,
+        "backup_enabled": false
+    },
+    {
+        "name": "증거 부족 환경"
+    }
+]
