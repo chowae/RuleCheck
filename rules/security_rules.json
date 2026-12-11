@@ -1,0 +1,12 @@
+[
+    {
+        "id": "RC-001",
+        "key": "audit_logging",
+        "name": "감사 로그 설정"
+    },
+    {
+        "id": "RC-002",
+        "key": "backup_enabled",
+        "name": "백업 설정"
+    }
+]
