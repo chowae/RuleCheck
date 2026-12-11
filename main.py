@@ -24,8 +24,8 @@ def main():
         parser.exit(1, f"[오류] {error}\n")
 
     print("=" * 60)
-    print("RuleCheck v0.2")
-    print("비AI 규칙 기반 보안 분석 도구")
+    print("RuleCheck v0.3")
+    print("비AI 규칙 기반 보안 분석 및 영향도 평가 도구")
     print("=" * 60)
 
     print("입력 파일:", args.input)
@@ -34,12 +34,15 @@ def main():
         print("\n분석 대상:", sample.get("name", f"대상 {index}"))
 
         for result in analyze(sample):
-            print(
-                result["rule_id"],
-                "|", result["check"],
-                "|", result["status"],
-                "|", result["reason"]
-            )
+            print("-" * 60)
+            print("규칙 번호:", result["rule_id"])
+            print("점검 항목:", result["check"])
+            print("분석 상태:", result["status"])
+            print("판단 근거:", result["reason"])
+            print("입력 증거:", result["evidence"])
+            print("개선 우선순위:", result["priority"])
+            print("잠재적 영향:", result["impact"])
+            print("대응 방안:", result["recommendation"])
 
 
 if __name__ == "__main__":

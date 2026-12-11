@@ -1,5 +1,6 @@
 import json
 from pathlib import Path
+from core.impact import evaluate_impact
 
 
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -7,7 +8,6 @@ RULE_FILE = BASE_DIR / "rules" / "security_rules.json"
 
 
 def load_rules():
-    # 외부 JSON 규칙 파일 불러오기
     with open(RULE_FILE, encoding="utf-8") as f:
         return json.load(f)
 
@@ -32,11 +32,15 @@ def analyze(data):
             status = "판단 보류"
             reason = "유효한 증거 부족"
 
+        impact = evaluate_impact(rule, status)
+
         results.append({
             "rule_id": rule["id"],
             "check": rule["name"],
             "status": status,
-            "reason": reason
+            "reason": reason,
+            "evidence": value if isinstance(value, bool) else None,
+            **impact
         })
 
     return results

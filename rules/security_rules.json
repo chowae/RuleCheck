@@ -2,11 +2,17 @@
     {
         "id": "RC-001",
         "key": "audit_logging",
-        "name": "감사 로그 설정"
+        "name": "감사 로그 설정",
+        "priority": "HIGH",
+        "impact": "보안 사고 발생 시 추적 및 원인 분석이 어려울 수 있음",
+        "recommendation": "감사 로그 활성화 및 정기적인 로그 검토"
     },
     {
         "id": "RC-002",
         "key": "backup_enabled",
-        "name": "백업 설정"
+        "name": "백업 설정",
+        "priority": "HIGH",
+        "impact": "데이터 손실 발생 시 복구가 어려울 수 있음",
+        "recommendation": "정기적인 백업 및 복구 가능 여부 검증"
     }
 ]
