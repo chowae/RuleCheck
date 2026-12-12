@@ -1,0 +1,70 @@
+[
+    {
+        "name": "정상 검증 환경",
+        "data": {
+            "audit_logging": true,
+            "backup_enabled": true,
+            "log_retention_reviewed": true,
+            "restore_test_completed": true,
+            "access_review_completed": true,
+            "update_policy_defined": true
+        },
+        "expected": [
+            "정상", "정상", "정상",
+            "정상", "정상", "정상"
+        ]
+    },
+    {
+        "name": "개선 필요 검증 환경",
+        "data": {
+            "audit_logging": false,
+            "backup_enabled": false,
+            "log_retention_reviewed": false,
+            "restore_test_completed": false,
+            "access_review_completed": false,
+            "update_policy_defined": false
+        },
+        "expected": [
+            "개선 필요", "개선 필요", "개선 필요",
+            "개선 필요", "개선 필요", "개선 필요"
+        ]
+    },
+    {
+        "name": "혼합 설정 검증 환경",
+        "data": {
+            "audit_logging": true,
+            "backup_enabled": false,
+            "log_retention_reviewed": true,
+            "restore_test_completed": false,
+            "access_review_completed": true,
+            "update_policy_defined": false
+        },
+        "expected": [
+            "정상", "개선 필요", "정상",
+            "개선 필요", "정상", "개선 필요"
+        ]
+    },
+    {
+        "name": "정규화 및 예외 검증 환경",
+        "data": {
+            "audit_logging": " TRUE ",
+            "backup_enabled": "FALSE",
+            "log_retention_reviewed": "unknown",
+            "restore_test_completed": null,
+            "access_review_completed": "true",
+            "update_policy_defined": "false"
+        },
+        "expected": [
+            "정상", "개선 필요", "판단 보류",
+            "판단 보류", "정상", "개선 필요"
+        ]
+    },
+    {
+        "name": "증거 부족 검증 환경",
+        "data": {},
+        "expected": [
+            "판단 보류", "판단 보류", "판단 보류",
+            "판단 보류", "판단 보류", "판단 보류"
+        ]
+    }
+]
