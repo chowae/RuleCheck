@@ -151,7 +151,7 @@ th {{
 <div class="container">
 
 <div class="header">
-    <h1>RuleCheck v0.8</h1>
+    <h1>RuleCheck v1.0</h1>
     <p>비AI 규칙 기반 분석 도구 성능 평가</p>
 </div>
 

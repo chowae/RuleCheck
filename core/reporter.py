@@ -14,7 +14,7 @@ def build_report(results):
 
     return {
         "product": "RuleCheck",
-        "version": "0.8",
+        "version": "1.0",
         "ai_enabled": False,
         "notice": "입력된 점검 기록에 대한 분석이며 실제 취약점 확인을 의미하지 않습니다.",
         "summary": {
@@ -153,7 +153,7 @@ th {{
 </head>
 <body>
 
-<h1>RuleCheck v0.8</h1>
+<h1>RuleCheck v1.0</h1>
 <p>비AI 규칙 기반 보안 분석 보고서</p>
 
 <div class="cards">
