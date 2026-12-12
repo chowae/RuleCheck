@@ -1,0 +1,182 @@
+[
+  {
+    "case_id": "CASE-001",
+    "rule_id": "RC-001",
+    "status": "정상",
+    "reason": "audit_logging 값이 Boolean true입니다."
+  },
+  {
+    "case_id": "CASE-001",
+    "rule_id": "RC-002",
+    "status": "정상",
+    "reason": "backup_enabled 값이 Boolean true입니다."
+  },
+  {
+    "case_id": "CASE-001",
+    "rule_id": "RC-003",
+    "status": "정상",
+    "reason": "log_retention_reviewed 값이 Boolean true입니다."
+  },
+  {
+    "case_id": "CASE-001",
+    "rule_id": "RC-004",
+    "status": "정상",
+    "reason": "restore_test_completed 값이 Boolean true입니다."
+  },
+  {
+    "case_id": "CASE-001",
+    "rule_id": "RC-005",
+    "status": "정상",
+    "reason": "access_review_completed 값이 Boolean true입니다."
+  },
+  {
+    "case_id": "CASE-001",
+    "rule_id": "RC-006",
+    "status": "정상",
+    "reason": "update_policy_defined 값이 Boolean true입니다."
+  },
+  {
+    "case_id": "CASE-002",
+    "rule_id": "RC-001",
+    "status": "개선 필요",
+    "reason": "audit_logging 값이 Boolean false입니다."
+  },
+  {
+    "case_id": "CASE-002",
+    "rule_id": "RC-002",
+    "status": "개선 필요",
+    "reason": "backup_enabled 값이 Boolean false입니다."
+  },
+  {
+    "case_id": "CASE-002",
+    "rule_id": "RC-003",
+    "status": "개선 필요",
+    "reason": "log_retention_reviewed 값이 Boolean false입니다."
+  },
+  {
+    "case_id": "CASE-002",
+    "rule_id": "RC-004",
+    "status": "개선 필요",
+    "reason": "restore_test_completed 값이 Boolean false입니다."
+  },
+  {
+    "case_id": "CASE-002",
+    "rule_id": "RC-005",
+    "status": "개선 필요",
+    "reason": "access_review_completed 값이 Boolean false입니다."
+  },
+  {
+    "case_id": "CASE-002",
+    "rule_id": "RC-006",
+    "status": "개선 필요",
+    "reason": "update_policy_defined 값이 Boolean false입니다."
+  },
+  {
+    "case_id": "CASE-003",
+    "rule_id": "RC-001",
+    "status": "정상",
+    "reason": "audit_logging 값이 Boolean true입니다."
+  },
+  {
+    "case_id": "CASE-003",
+    "rule_id": "RC-002",
+    "status": "개선 필요",
+    "reason": "backup_enabled 값이 Boolean false입니다."
+  },
+  {
+    "case_id": "CASE-003",
+    "rule_id": "RC-003",
+    "status": "정상",
+    "reason": "log_retention_reviewed 값이 Boolean true입니다."
+  },
+  {
+    "case_id": "CASE-003",
+    "rule_id": "RC-004",
+    "status": "개선 필요",
+    "reason": "restore_test_completed 값이 Boolean false입니다."
+  },
+  {
+    "case_id": "CASE-003",
+    "rule_id": "RC-005",
+    "status": "정상",
+    "reason": "access_review_completed 값이 Boolean true입니다."
+  },
+  {
+    "case_id": "CASE-003",
+    "rule_id": "RC-006",
+    "status": "개선 필요",
+    "reason": "update_policy_defined 값이 Boolean false입니다."
+  },
+  {
+    "case_id": "CASE-004",
+    "rule_id": "RC-001",
+    "status": "정상",
+    "reason": "audit_logging 값이 문자열 ' TRUE '이며, 앞뒤 공백 제거 및 대소문자 정규화 후 'true'입니다."
+  },
+  {
+    "case_id": "CASE-004",
+    "rule_id": "RC-002",
+    "status": "개선 필요",
+    "reason": "backup_enabled 값이 문자열 'FALSE'이며, 대소문자 정규화 후 'false'입니다."
+  },
+  {
+    "case_id": "CASE-004",
+    "rule_id": "RC-003",
+    "status": "판단 보류",
+    "reason": "log_retention_reviewed 값이 문자열 'unknown'으로, true 또는 false에 해당하지 않습니다."
+  },
+  {
+    "case_id": "CASE-004",
+    "rule_id": "RC-004",
+    "status": "판단 보류",
+    "reason": "restore_test_completed 값이 null입니다."
+  },
+  {
+    "case_id": "CASE-004",
+    "rule_id": "RC-005",
+    "status": "정상",
+    "reason": "access_review_completed 값이 문자열 'true'입니다."
+  },
+  {
+    "case_id": "CASE-004",
+    "rule_id": "RC-006",
+    "status": "개선 필요",
+    "reason": "update_policy_defined 값이 문자열 'false'입니다."
+  },
+  {
+    "case_id": "CASE-005",
+    "rule_id": "RC-001",
+    "status": "판단 보류",
+    "reason": "audit_logging 항목이 누락되었습니다."
+  },
+  {
+    "case_id": "CASE-005",
+    "rule_id": "RC-002",
+    "status": "판단 보류",
+    "reason": "backup_enabled 항목이 누락되었습니다."
+  },
+  {
+    "case_id": "CASE-005",
+    "rule_id": "RC-003",
+    "status": "판단 보류",
+    "reason": "log_retention_reviewed 항목이 누락되었습니다."
+  },
+  {
+    "case_id": "CASE-005",
+    "rule_id": "RC-004",
+    "status": "판단 보류",
+    "reason": "restore_test_completed 항목이 누락되었습니다."
+  },
+  {
+    "case_id": "CASE-005",
+    "rule_id": "RC-005",
+    "status": "판단 보류",
+    "reason": "access_review_completed 항목이 누락되었습니다."
+  },
+  {
+    "case_id": "CASE-005",
+    "rule_id": "RC-006",
+    "status": "판단 보류",
+    "reason": "update_policy_defined 항목이 누락되었습니다."
+  }
+]
