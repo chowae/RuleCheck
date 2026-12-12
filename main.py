@@ -3,6 +3,7 @@ from pathlib import Path
 
 from core.analyzer import analyze
 from core.validator import load_input
+from core.normalizer import normalize
 from core.reporter import generate_reports
 
 
@@ -31,7 +32,7 @@ def main():
         parser.exit(1, f"[오류] {error}\n")
 
     print("=" * 60)
-    print("RuleCheck v0.5")
+    print("RuleCheck v0.6")
     print("비AI 규칙 기반 보안 분석 및 영향도 평가 도구")
     print("=" * 60)
 
@@ -42,7 +43,7 @@ def main():
     for index, sample in enumerate(samples, start=1):
 
         name = sample.get("name", f"대상 {index}")
-        results = analyze(sample)
+        results = analyze(normalize(sample))
 
         all_results.append({
             "name": name,

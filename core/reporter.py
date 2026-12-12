@@ -2,6 +2,7 @@ import json
 from pathlib import Path
 from html import escape
 from collections import Counter
+from core.comparator import compare_targets
 
 
 def build_report(results):
@@ -13,7 +14,7 @@ def build_report(results):
 
     return {
         "product": "RuleCheck",
-        "version": "0.5",
+        "version": "0.6",
         "ai_enabled": False,
         "notice": "입력된 점검 기록에 대한 분석이며 실제 취약점 확인을 의미하지 않습니다.",
         "summary": {
@@ -23,6 +24,7 @@ def build_report(results):
             "warning": counts["개선 필요"],
             "unknown": counts["판단 보류"]
         },
+        "comparison": compare_targets(results),
         "targets": results
     }
 
@@ -77,6 +79,27 @@ def save_html(report, output_dir):
 
             rows.append("<tr>" + "".join(cells) + "</tr>")
 
+    comparison_rows = []
+
+    for item in report["comparison"]:
+        values = [
+            item["name"],
+            item["total"],
+            item["normal"],
+            item["warning"],
+            item["unknown"],
+            str(item["coverage"]) + "%"
+        ]
+
+        cells = [
+            f"<td>{escape(str(value))}</td>"
+            for value in values
+        ]
+
+        comparison_rows.append(
+            "<tr>" + "".join(cells) + "</tr>"
+        )
+
     content = f"""
 <!DOCTYPE html>
 <html lang="ko">
@@ -130,7 +153,7 @@ th {{
 </head>
 <body>
 
-<h1>RuleCheck v0.5</h1>
+<h1>RuleCheck v0.6</h1>
 <p>비AI 규칙 기반 보안 분석 보고서</p>
 
 <div class="cards">
@@ -166,7 +189,23 @@ th {{
 </div>
 </div>
 
+
+<h2>대상별 비교 분석</h2>
+
+<table>
+<tr>
+<th>분석 대상</th>
+<th>전체 점검</th>
+<th>정상</th>
+<th>개선 필요</th>
+<th>판단 보류</th>
+<th>분석 가능 비율</th>
+</tr>
+{"".join(comparison_rows)}
+</table>
+
 <h2>상세 분석 결과</h2>
+
 
 <table>
 <tr>
