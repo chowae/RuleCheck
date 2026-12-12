@@ -5,6 +5,8 @@ from time import perf_counter
 from core.analyzer import analyze
 from core.normalizer import normalize
 from core.evaluator import evaluate
+from core.evaluator import confusion_matrix
+from core.evaluation_report import save_evaluation_html
 
 
 BASE_DIR = Path(__file__).resolve().parent
@@ -86,6 +88,7 @@ def main():
     report = {
         "dataset": "가상 평가 데이터",
         "scope": "보안 설정 기록 분류 성능",
+        "confusion_matrix": confusion_matrix(expected, predicted),
         "metrics": metrics
     }
 
@@ -97,6 +100,8 @@ def main():
     )
 
     print("\n성능 평가 보고서:", path)
+    html_path = save_evaluation_html(report, output)
+    print("HTML 성능 평가 보고서:", html_path)
 
 
 if __name__ == "__main__":

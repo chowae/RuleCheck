@@ -73,3 +73,23 @@ def evaluate(expected, predicted):
             unknown_correct, unknown_expected
         )
     }
+
+
+def confusion_matrix(expected, predicted):
+    if len(expected) != len(predicted):
+        raise ValueError("평가 데이터 개수가 일치하지 않습니다.")
+
+    labels = ["정상", "개선 필요", "판단 보류"]
+
+    matrix = {
+        actual: {result: 0 for result in labels}
+        for actual in labels
+    }
+
+    for actual, result in zip(expected, predicted):
+        if actual not in labels or result not in labels:
+            raise ValueError("지원하지 않는 분류 결과입니다.")
+
+        matrix[actual][result] += 1
+
+    return matrix
