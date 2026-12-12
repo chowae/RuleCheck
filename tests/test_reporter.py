@@ -23,10 +23,10 @@ class TestReporter(unittest.TestCase):
         report = build_report(self.results)
 
         self.assertEqual(report["summary"]["targets"], 1)
-        self.assertEqual(report["summary"]["total"], 2)
+        self.assertEqual(report["summary"]["total"], 6)
         self.assertEqual(report["summary"]["normal"], 1)
         self.assertEqual(report["summary"]["warning"], 1)
-        self.assertEqual(report["summary"]["unknown"], 0)
+        self.assertEqual(report["summary"]["unknown"], 4)
 
     def test_report_files(self):
         with tempfile.TemporaryDirectory() as folder:

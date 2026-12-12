@@ -14,5 +14,37 @@
         "priority": "HIGH",
         "impact": "데이터 손실 발생 시 복구가 어려울 수 있음",
         "recommendation": "정기적인 백업 및 복구 가능 여부 검증"
+    },
+    {
+        "id": "RC-003",
+        "key": "log_retention_reviewed",
+        "name": "로그 보존 정책 검토",
+        "priority": "MEDIUM",
+        "impact": "사고 분석에 필요한 과거 기록이 부족할 수 있음",
+        "recommendation": "로그 보존 기간 및 관리 정책 검토"
+    },
+    {
+        "id": "RC-004",
+        "key": "restore_test_completed",
+        "name": "백업 복구 테스트 수행",
+        "priority": "HIGH",
+        "impact": "백업이 존재하더라도 실제 복구에 실패할 수 있음",
+        "recommendation": "정기적인 백업 복구 테스트 수행"
+    },
+    {
+        "id": "RC-005",
+        "key": "access_review_completed",
+        "name": "사용자 접근 권한 검토",
+        "priority": "HIGH",
+        "impact": "불필요한 접근 권한이 유지될 수 있음",
+        "recommendation": "최소 권한 원칙에 따른 접근 권한 정기 검토"
+    },
+    {
+        "id": "RC-006",
+        "key": "update_policy_defined",
+        "name": "보안 업데이트 정책 수립",
+        "priority": "MEDIUM",
+        "impact": "보안 업데이트 적용 및 관리가 지연될 수 있음",
+        "recommendation": "보안 업데이트 관리 정책 및 적용 절차 수립"
     }
 ]

@@ -2,12 +2,20 @@
     {
         "name": "정상 환경",
         "audit_logging": true,
-        "backup_enabled": true
+        "backup_enabled": true,
+        "log_retention_reviewed": true,
+        "restore_test_completed": true,
+        "access_review_completed": true,
+        "update_policy_defined": true
     },
     {
         "name": "보안 개선 필요 환경",
         "audit_logging": false,
-        "backup_enabled": false
+        "backup_enabled": false,
+        "log_retention_reviewed": false,
+        "restore_test_completed": false,
+        "access_review_completed": false,
+        "update_policy_defined": false
     },
     {
         "name": "증거 부족 환경"

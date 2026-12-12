@@ -31,7 +31,7 @@ def main():
         parser.exit(1, f"[오류] {error}\n")
 
     print("=" * 60)
-    print("RuleCheck v0.4")
+    print("RuleCheck v0.5")
     print("비AI 규칙 기반 보안 분석 및 영향도 평가 도구")
     print("=" * 60)
 
